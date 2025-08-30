@@ -1,0 +1,259 @@
+/* Global styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 80;
+  padding: 80;
+  background: aquamarine; /* 🌊 Background color */
+  color: #333333;
+}
+
+.container {
+  padding: 30px;
+  background: rgba(245, 245, 245, 0.784);
+  
+}
+
+/* Navbar */
+.navbar {
+  background: #004d4d;   /* dark aquamarine tone */
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;   /* stack title and links vertically */
+  align-items: center;      /* center horizontally */
+  text-align: center;
+}
+
+.navbar h1 {
+  margin: 0 0 10px 0;   /* space below the title */
+  font-size: 2rem;
+  color: white;
+}
+
+.nav-links {
+  list-style:none;
+  display: flex;
+  gap: 40px;             /* spacing between links */
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+}
+
+/* Landing Page */
+.landing {
+  padding: 80px 40px 80px 40px;
+  text-align: center;
+  background: rgb(127, 253, 255);
+  min-height: 80vh; /* fill the screen nicely */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.landing h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #002533;
+  font-style: oblique;
+}
+
+.landing p {
+  font-size: 1.3rem;
+  font-style: italic;
+  max-width: 600px;
+  line-height: 1.6;
+  color: #004040;
+}
+/* Centered container for all main pages */
+.container {
+  max-width: 800px;      /* keeps content readable */
+  margin: 0 auto;        /* centers horizontally */
+  padding: 40px;         /* breathing space */
+  background: rgb(255, 255, 255);     /* contrast against aquamarine */
+  border-radius: 10px;   /* smooth edges */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+
+
+.btn {
+  background: #007bff;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+/* Card/Form */
+.card {
+  background: rgb(255, 255, 255);
+  padding: 20px;
+  max-width: 450px;
+  margin: 40px auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #004080;
+}
+
+.form input,
+.form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Dashboard */
+.dashboard {
+  max-width: 700px;
+  margin: 40px auto;
+  background: rgb(255, 255, 255);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard h2 {
+  text-align: center;
+  color: #004080;
+  margin-bottom: 20px;
+}
+
+.payment-list {
+  list-style: none;
+  padding: 0;
+}
+
+.payment-item {
+  background: #fdfdfd;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.customer {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.details {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.amount {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #007bff;
+}
+
+/* Action buttons */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.edit-btn, .delete-btn, .save-btn, .cancel-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+/* Edit button */
+.edit-btn {
+  background: #ffc107;
+  color: #333;
+}
+.edit-btn:hover {
+  background: #e0a800;
+}
+
+/* Delete button */
+.delete-btn {
+  background: #dc3545;
+  color: white;
+}
+.delete-btn:hover {
+  background: #a71d2a;
+}
+
+/* Save button */
+.save-btn {
+  background: #28a745;
+  color: rgb(255, 255, 255);
+}
+.save-btn:hover {
+  background: #1e7e34;
+}
+
+/* Cancel button */
+.cancel-btn {
+  background: #6c757d;
+  color: white;
+}
+.cancel-btn:hover {
+  background: #565e64;
+}
+
+/* Inline edit form */
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+.edit-form input, .edit-form select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-bar input {
+  width: 80%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+
